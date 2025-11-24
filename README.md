@@ -1,5 +1,5 @@
+#原作者：https://github.com/Tnze/miband-heart-rate！！！！
 # MiBand Heart Rate for OBS
-原作者：https://github.com/Tnze/miband-heart-rate！！！！
 > This edition listening at <http://127.0.0.1:3030> so you can use it on OBS browser source.
 >
 > 该版本在 <http://127.0.0.1:3030> 监听HTTP请求，你可以在 OBS 中将其添加为浏览器源。以在直播时显示心率。
